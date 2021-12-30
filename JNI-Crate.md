@@ -1,0 +1,3 @@
+# wpgu-mc-jni
+
+This is the crate that interfaces wgpu-mc with Minecraft: Java Edition. It's a heavy WIP and the most complex part at the moment is probably OpenGL emulation. As the game heavily relies on OpenGL for it's GUI code, it would be too much of an undertaking to re-write that myself, so I did the next best thing and am lightly emulating OpenGL state, on top of wgpu. I'm essentially just reverse engineering the calls to `GlStateManager` with a Fabric mod and am re-writing those to call methods located in the JNI crate.
