@@ -1,3 +1,3 @@
 # wpgu-mc-jni
 
-This is the crate that interfaces wgpu-mc with Minecraft: Java Edition. It's a heavy WIP and the most complex part at the moment is probably OpenGL emulation. As the game heavily relies on OpenGL for it's GUI code, it would be too much of an undertaking to re-write that myself, so I did the next best thing and am lightly emulating OpenGL state, on top of wgpu. I'm essentially just reverse engineering the calls to `GlStateManager` with a Fabric mod and am re-writing those to call methods located in the JNI crate.
+This is the crate that Electrum talks to. It exposes functions that are specifically for dealing with data coming in from Minecraft, which it then processes and gives to wgpu-mc. It doesn't do anything special that any other crate couldn't, it just takes advantage of wpgu-mc's modularity.
