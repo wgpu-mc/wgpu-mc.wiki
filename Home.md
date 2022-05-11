@@ -1,17 +1,17 @@
 # Welcome to the wgpu-mc wiki!
 
-### I'm writing this to give a bit of an explanation to how the project works so that it's easier for potential contributors to get a handle on how the whole project is laid out.
+I'm writing this to give a bit of an explanation to how the project works so that it's easier for potential contributors to get a handle on how the whole project is laid out.
 
-### There are two parts that make up the wgpu-mc mod, **the Rust part**, and **the Fabric part**.
+### There are two projects here. One of them is wgpu-mc itself, and the other is Electrum, the Fabric mod which interfaces with Minecraft to make it use wgpu-mc instead of Blaze3D as its rendering engine.
 
-## The Fabric Part
+## Electrum
 
 This is the part of the mod that interfaces with Minecraft itself to hook into wgpu-mc using the Java Native Interface (JNI for short).
 Quite a bit of stuff happens here, but the high-level overview is:
 
 * Disable Blaze3D and any code that calls or initializes LWJGL
 * Hook into the important sections of the game and re-implement any missing core functionality to the game that was disabled by the first step.
-* Generate a command queue and upload to Rust this at the end of each frame
+* Generate a command queue for GUIs and upload to Rust this at the end of each frame
 * Upload chunks and other game state data to the renderer whenever necessary
 
 ## The Rust Part (the renderer)
