@@ -1,4 +1,4 @@
-# Setting up a development environment
+# Setting up the development environment
 
 This is specifically for developers & testers (who know what they are doing!) who want to set up Electrum in a development environment. Currently the whole project is in a pre-release state, so this is the only way to get it running as of now. (If you're reading this in the future and there's a stable release, make sure to tell someone to update this part of the wiki)
 
