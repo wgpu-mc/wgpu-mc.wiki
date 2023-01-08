@@ -19,3 +19,13 @@ Quite a bit of stuff happens here, but the high-level overview is:
 This is composed of three crates, the renderer, the JNI interface, and the demo (which is used for testing the renderer independent to Minecraft). The two important ones are the renderer (wgpu-mc crate) and the JNI interface (wgpu-mc-jni).
 
 If you're not familiar with wgpu, I would recommend checking out the [https://sotrh.github.io/learn-wgpu/](Learn Wgpu) tutorial.
+
+## Known issues
+
+### `[Render thread/ERROR] (Minecraft) Failed to verify authentication`
+
+This happens because you're not logged in when running in dev mode - nothing to worry about, you just can't join any non-offline servers.
+
+### Recovering from unsupported resolution (1280x720)
+
+Known problem, just click "OK" and it will go away and launch the client.
